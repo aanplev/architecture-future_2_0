@@ -1,0 +1,94 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" version="29.4.0">
+  <diagram name="C4-Container-Final" id="0">
+    <mxGraphModel dx="2262" dy="2542" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="u1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;" value="Operators" vertex="1">
+          <mxGeometry height="60" width="140" x="40" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="u2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;" value="Business Users" vertex="1">
+          <mxGeometry height="60" width="160" x="1810" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="api" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;" value="API Gateway (auth, rate limit)" vertex="1">
+          <mxGeometry height="80" width="220" x="240" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="med" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;" value="Medical Domain Service" vertex="1">
+          <mxGeometry height="80" width="260" x="520" y="-20" as="geometry" />
+        </mxCell>
+        <mxCell id="meddb" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#fff2cc;" value="Medical DB (operational only)" vertex="1">
+          <mxGeometry height="80" width="200" x="550" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="fin" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;" value="Fintech Domain Service" vertex="1">
+          <mxGeometry height="80" width="260" x="520" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="findb" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#fff2cc;" value="Fintech DB (operational only)" vertex="1">
+          <mxGeometry height="80" width="200" x="550" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="ai" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;" value="AI Service" vertex="1">
+          <mxGeometry height="80" width="260" x="520" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="aistore" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#fff2cc;" value="Feature Store" vertex="1">
+          <mxGeometry height="80" width="200" x="800" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="bus" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;" value="Event Streaming Platform" vertex="1">
+          <mxGeometry height="100" width="300" x="1060" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="proc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;" value="Stream Processing / Sanitization" vertex="1">
+          <mxGeometry height="100" width="300" x="1400" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="lake" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#e1d5e7;" value="Analytics Data Lake (no PII)" vertex="1">
+          <mxGeometry height="80" width="240" x="1770" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="mart" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#e1d5e7;" value="Semantic Layer / Data Marts" vertex="1">
+          <mxGeometry height="80" width="240" x="1770" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="portal" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;" value="Self-Service BI Portal" vertex="1">
+          <mxGeometry height="80" width="240" x="1770" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="czI2kgNsUZWz4avwaxS8-1" edge="1" parent="1" source="u1" target="api">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="czI2kgNsUZWz4avwaxS8-2" edge="1" parent="1" source="api" target="med">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="czI2kgNsUZWz4avwaxS8-3" edge="1" parent="1" source="api" target="fin">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="czI2kgNsUZWz4avwaxS8-4" edge="1" parent="1" source="med" target="meddb">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="czI2kgNsUZWz4avwaxS8-5" edge="1" parent="1" source="fin" target="findb">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="czI2kgNsUZWz4avwaxS8-6" edge="1" parent="1" source="med" target="bus">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="czI2kgNsUZWz4avwaxS8-7" edge="1" parent="1" source="fin" target="bus">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="czI2kgNsUZWz4avwaxS8-8" edge="1" parent="1" source="bus" target="ai">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="czI2kgNsUZWz4avwaxS8-9" edge="1" parent="1" source="ai" target="bus">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="czI2kgNsUZWz4avwaxS8-10" edge="1" parent="1" source="bus" target="proc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="czI2kgNsUZWz4avwaxS8-11" edge="1" parent="1" source="proc" target="lake">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="czI2kgNsUZWz4avwaxS8-12" edge="1" parent="1" source="lake" target="mart">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="czI2kgNsUZWz4avwaxS8-13" edge="1" parent="1" source="mart" target="portal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="czI2kgNsUZWz4avwaxS8-14" edge="1" parent="1" source="u2" target="portal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
