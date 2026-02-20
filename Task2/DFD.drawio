@@ -1,0 +1,52 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" version="29.4.0">
+  <diagram name="DFD-Domains-Labeled" id="0">
+    <mxGraphModel dx="1566" dy="929" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="clinical" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;" value="Clinical Care Domain" vertex="1">
+          <mxGeometry height="100" width="220" x="40" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="fintech" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;" value="Financial Services Domain" vertex="1">
+          <mxGeometry height="100" width="220" x="300" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="partners" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;" value="Partner Integration Domain" vertex="1">
+          <mxGeometry height="100" width="220" x="140" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="ai" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;" value="AI Diagnostics Domain" vertex="1">
+          <mxGeometry height="100" width="220" x="690" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="events" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;" value="Event Streaming Platform" vertex="1">
+          <mxGeometry height="90" width="260" x="670" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="processing" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;" value="Data Processing / Sanitization" vertex="1">
+          <mxGeometry height="100" width="260" x="670" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="analytics" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;" value="Analytics and Data Products" vertex="1">
+          <mxGeometry height="120" width="260" x="1010" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="clinical" target="events" value="PatientRegistered, DiagnosisCreated, MedicalImageUploaded">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="fintech" target="events" value="InvoiceIssued, PaymentCompleted, CreditApproved">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="partners" target="events" value="LabResultReceived, DeviceMeasurementUploaded">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="events" target="ai" value="DiagnosisRequested, MedicalImageUploaded">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="ai" target="events" value="DiagnosisCalculated, RiskScoreCalculated">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="events" target="processing" value="RawDomainEvents">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="processing" target="analytics" value="SanitizedBusinessEvents, AggregatedMetrics">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
